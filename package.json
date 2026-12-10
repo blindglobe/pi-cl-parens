@@ -1,0 +1,30 @@
+{
+  "name": "@ajrossini/pi-cl-parens",
+  "version": "0.1.0",
+  "description": "Reader-aware Common Lisp parenthesis checking for pi: blocks unbalanced .lisp edits and registers a cl_check_parens tool.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "common-lisp",
+    "lisp",
+    "extension"
+  ],
+  "license": "MIT",
+  "author": "AJ Rossini <blindglobe@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blindglobe/pi-cl-parens.git"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/cl-parens/index.ts"
+    ]
+  }
+}
