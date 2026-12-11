@@ -62,6 +62,13 @@ pi-cl-parens/
         └── scanner.ts    # reader-aware paren scanner
 ```
 
+Companion packages: [pi-cl-package-lint](../pi-cl-package-lint) (portability rules),
+[pi-cl-reload](../pi-cl-reload) (one-shot compile check),
+[pi-cl-repl](../pi-cl-repl) (persistent session),
+[pi-cl-test-matrix](../pi-cl-test-matrix) (multi-implementation tests).
+The two gates are complementary: cl-parens catches structural damage,
+cl-package-lint catches portability regressions.
+
 ## License
 
 MIT
